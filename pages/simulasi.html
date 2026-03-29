@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simulasi virtual uji golongan darah ABO berbasis Articulate Storyline.">
+  <title>Simulasi | Virtual Lab Uji Golongan Darah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../script.js"></script>
+</head>
+<body data-page="simulasi">
+  <div class="page-background" aria-hidden="true"></div>
+
+  <header class="site-header" data-site-header>
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">VB</span>
+        <span class="brand-text">
+          <strong>Virtual Biology Lab</strong>
+          <small>ABO Blood Type Testing</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Buka menu navigasi" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" data-nav-menu>
+        <a href="../index.html" data-nav="home">Home</a>
+        <a href="prosedur.html" data-nav="prosedur">Prosedur</a>
+        <a href="simulasi.html" data-nav="simulasi">Simulasi</a>
+        <a href="quiz.html" data-nav="quiz">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero container narrow">
+      <span class="eyebrow">Laboratorium Interaktif</span>
+      <h1>Simulasi Uji Golongan Darah</h1>
+      <p class="lead">
+        Jalankan simulasi untuk mempraktikkan penetesan serum, mengamati aglutinasi, dan menghubungkan hasil
+        reaksi dengan konsep sistem ABO.
+      </p>
+    </section>
+
+    <section class="content-section container">
+      <div class="simulation-panel card">
+        <div class="simulation-header">
+          <div>
+            <span class="eyebrow">Embedded Storyline</span>
+            <h2>Area Praktikum Virtual</h2>
+          </div>
+          <a class="button button-secondary" href="../UjiGolonganDarah - Storyline output/story.html" target="_blank" rel="noopener noreferrer">
+            Buka di Tab Baru
+          </a>
+        </div>
+
+        <div class="simulation-stage" data-simulation-stage>
+          <div class="simulation-loader" data-simulation-loader>
+            <div class="spinner" aria-hidden="true"></div>
+            <p>Memuat simulasi laboratorium virtual...</p>
+          </div>
+
+          <div class="simulation-frame-shell">
+            <iframe
+              src="../UjiGolonganDarah - Storyline output/story.html"
+              title="Simulasi Virtual Uji Golongan Darah"
+              loading="lazy"
+              allowfullscreen
+              data-simulation-frame></iframe>
+          </div>
+        </div>
+
+        <div class="simulation-notes">
+          <article class="note-card">
+            <h3>Rasio Tetap 1280 × 720</h3>
+            <p>Tampilan simulasi dipertahankan pada proporsi aslinya agar kontrol dan animasi Storyline tetap konsisten.</p>
+          </article>
+          <article class="note-card">
+            <h3>Skala Visual Adaptif</h3>
+            <p>Iframe ditempatkan di tengah dengan transform scale agar nyaman dibaca pada desktop maupun perangkat lebih kecil.</p>
+          </article>
+          <article class="note-card">
+            <h3>Gunakan Bersama Prosedur</h3>
+            <p>Sebelum memulai, bandingkan langkah simulasi dengan prosedur praktikum untuk memperkuat pemahaman konseptual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Simulasi ini menggunakan output Storyline secara mandiri dan ditampilkan melalui embed terpisah.</p>
+      <a href="quiz.html" class="footer-link">Lanjut ke Quiz</a>
+    </div>
+  </footer>
+</body>
+</html>

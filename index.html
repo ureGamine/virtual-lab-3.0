@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Virtual Biology Lab untuk mempelajari sistem golongan darah ABO, reaksi antigen-antibodi, dan interpretasi aglutinasi.">
+  <title>Virtual Lab Uji Golongan Darah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="home">
+  <div class="page-background" aria-hidden="true"></div>
+
+  <header class="site-header" data-site-header>
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">VB</span>
+        <span class="brand-text">
+          <strong>Virtual Biology Lab</strong>
+          <small>ABO Blood Type Testing</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Buka menu navigasi" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" data-nav-menu>
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="pages/prosedur.html" data-nav="prosedur">Prosedur</a>
+        <a href="pages/simulasi.html" data-nav="simulasi">Simulasi</a>
+        <a href="pages/quiz.html" data-nav="quiz">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section container">
+      <div class="hero-copy">
+        <span class="eyebrow">Praktikum Hematologi Dasar</span>
+        <h1>Virtual Lab Uji Golongan Darah</h1>
+        <p class="lead">
+          Pelajari cara menentukan golongan darah melalui reaksi antigen dan antibodi pada sistem ABO.
+          Website ini menggabungkan materi konsep, prosedur praktikum, simulasi interaktif, dan kuis evaluasi.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="pages/simulasi.html">Mulai Simulasi</a>
+          <a class="button button-secondary" href="pages/prosedur.html">Lihat Prosedur</a>
+        </div>
+        <div class="hero-metrics">
+          <article class="metric-card">
+            <strong>4</strong>
+            <span>Golongan utama dalam sistem ABO</span>
+          </article>
+          <article class="metric-card">
+            <strong>3</strong>
+            <span>Serum reagen untuk membaca reaksi</span>
+          </article>
+          <article class="metric-card">
+            <strong>1</strong>
+            <span>Konsep kunci: aglutinasi</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual card">
+        <div class="hero-lab-grid">
+          <article class="glass-tile">
+            <span class="tile-label anti-a">Anti-A</span>
+            <p>Bereaksi jika antigen A terdapat pada permukaan eritrosit.</p>
+          </article>
+          <article class="glass-tile">
+            <span class="tile-label anti-b">Anti-B</span>
+            <p>Bereaksi jika antigen B terdapat pada permukaan eritrosit.</p>
+          </article>
+          <article class="glass-tile emphasis">
+            <span class="tile-label anti-ab">Anti-AB</span>
+            <p>Digunakan sebagai konfirmasi karena dapat mengenali antigen A maupun B.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section container">
+      <div class="section-heading">
+        <span class="eyebrow">Konsep Dasar</span>
+        <h2>Sistem ABO dan Reaksi Aglutinasi</h2>
+        <p>
+          Sistem ABO mengelompokkan darah berdasarkan antigen yang menempel pada permukaan sel darah merah.
+          Saat sampel darah dicampurkan dengan serum yang mengandung antibodi spesifik, akan muncul aglutinasi
+          jika antigen yang sesuai tersedia.
+        </p>
+      </div>
+
+      <div class="two-column-grid">
+        <article class="card info-card">
+          <h3>Apa itu antigen dan antibodi?</h3>
+          <p>
+            Antigen adalah penanda pada permukaan eritrosit. Antibodi pada serum reagen akan mengenali antigen
+            tertentu, lalu memicu penggumpalan bila terjadi kecocokan. Inilah dasar identifikasi golongan darah.
+          </p>
+        </article>
+        <article class="card info-card">
+          <h3>Makna aglutinasi</h3>
+          <p>
+            Aglutinasi berarti sel darah merah menggumpal karena ikatan antigen-antibodi. Dalam uji golongan darah,
+            reaksi ini menandakan serum yang digunakan sesuai dengan antigen pada sampel darah.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section container">
+      <div class="section-heading">
+        <span class="eyebrow">Pola Reaksi</span>
+        <h2>Interpretasi Golongan Darah</h2>
+        <p>
+          Gunakan pola reaksi di bawah untuk membaca hasil pengujian. Perhatikan bahwa serum Anti-AB juga akan
+          bereaksi pada darah yang memiliki antigen A, antigen B, atau keduanya.
+        </p>
+      </div>
+
+      <div class="blood-grid">
+        <article class="card blood-card type-a">
+          <div class="blood-card-header">
+            <span class="blood-badge">A</span>
+            <h3>Golongan A</h3>
+          </div>
+          <p>Memiliki antigen A pada eritrosit.</p>
+          <ul class="card-list">
+            <li>Bereaksi dengan Serum Anti-A</li>
+            <li>Bereaksi juga dengan Serum Anti-AB</li>
+            <li>Tidak bereaksi dengan Serum Anti-B</li>
+          </ul>
+        </article>
+
+        <article class="card blood-card type-b">
+          <div class="blood-card-header">
+            <span class="blood-badge">B</span>
+            <h3>Golongan B</h3>
+          </div>
+          <p>Memiliki antigen B pada eritrosit.</p>
+          <ul class="card-list">
+            <li>Bereaksi dengan Serum Anti-B</li>
+            <li>Bereaksi juga dengan Serum Anti-AB</li>
+            <li>Tidak bereaksi dengan Serum Anti-A</li>
+          </ul>
+        </article>
+
+        <article class="card blood-card type-ab">
+          <div class="blood-card-header">
+            <span class="blood-badge">AB</span>
+            <h3>Golongan AB</h3>
+          </div>
+          <p>Memiliki antigen A dan B pada eritrosit.</p>
+          <ul class="card-list">
+            <li>Bereaksi dengan Serum Anti-A</li>
+            <li>Bereaksi dengan Serum Anti-B</li>
+            <li>Bereaksi dengan Serum Anti-AB</li>
+          </ul>
+        </article>
+
+        <article class="card blood-card type-o">
+          <div class="blood-card-header">
+            <span class="blood-badge">O</span>
+            <h3>Golongan O</h3>
+          </div>
+          <p>Tidak memiliki antigen A maupun B pada eritrosit.</p>
+          <ul class="card-list">
+            <li>Tidak bereaksi dengan Serum Anti-A</li>
+            <li>Tidak bereaksi dengan Serum Anti-B</li>
+            <li>Tidak bereaksi dengan Serum Anti-AB</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section container">
+      <div class="reaction-panel card">
+        <div>
+          <span class="eyebrow">Ringkasan Cepat</span>
+          <h2>Membaca Hasil Uji</h2>
+          <p>
+            Jika darah menggumpal pada area tertentu, berarti serum pada area itu menemukan antigen yang cocok.
+            Kombinasi area yang menggumpal menentukan golongan darah sampel.
+          </p>
+        </div>
+
+        <div class="reaction-matrix">
+          <div class="matrix-item">
+            <span class="matrix-label">Anti-A (+), Anti-B (-), Anti-AB (+)</span>
+            <strong>Golongan A</strong>
+          </div>
+          <div class="matrix-item">
+            <span class="matrix-label">Anti-A (-), Anti-B (+), Anti-AB (+)</span>
+            <strong>Golongan B</strong>
+          </div>
+          <div class="matrix-item">
+            <span class="matrix-label">Anti-A (+), Anti-B (+), Anti-AB (+)</span>
+            <strong>Golongan AB</strong>
+          </div>
+          <div class="matrix-item">
+            <span class="matrix-label">Anti-A (-), Anti-B (-), Anti-AB (-)</span>
+            <strong>Golongan O</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Virtual Biology Lab dibuat untuk pembelajaran sistem ABO secara interaktif, ringkas, dan responsif.</p>
+      <a href="pages/quiz.html" class="footer-link">Uji Pemahaman</a>
+    </div>
+  </footer>
+</body>
+</html>
