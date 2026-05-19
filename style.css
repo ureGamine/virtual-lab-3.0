@@ -29,6 +29,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 11rem;
 }
 
 body {
@@ -96,6 +97,7 @@ a.button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 1rem;
   padding: 0.9rem 1rem;
   background: rgba(255, 255, 255, 0.78);
@@ -131,8 +133,22 @@ a.button {
   line-height: 1.2;
 }
 
+.brand-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
 .brand-text strong {
   font-size: 0.98rem;
+}
+
+.brand-identity {
+  color: var(--text);
+  font-size: 0.98rem;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .brand-text small {
@@ -144,13 +160,16 @@ a.button {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .nav-menu a {
   position: relative;
-  padding: 0.78rem 1rem;
+  padding: 0.72rem 0.82rem;
   border-radius: 999px;
   color: var(--text-soft);
+  font-size: 0.95rem;
   font-weight: 500;
   transition: transform var(--transition), background var(--transition), color var(--transition);
 }
@@ -392,6 +411,7 @@ p {
 
 .content-section {
   padding: 1.6rem 0 2.3rem;
+  scroll-margin-top: 11rem;
 }
 
 .section-heading {
@@ -420,8 +440,80 @@ p {
 .info-card,
 .resource-card,
 .interpretation-card,
-.note-card {
+.note-card,
+.pbl-case,
+.objective-card {
   padding: 1.45rem;
+}
+
+.pbl-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.pbl-case {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 5px solid var(--primary);
+  background:
+    linear-gradient(135deg, rgba(185, 28, 28, 0.08), rgba(255, 255, 255, 0.9)),
+    var(--surface-strong);
+}
+
+.pbl-case h3 {
+  margin-bottom: 0.75rem;
+}
+
+.case-label {
+  width: fit-content;
+  margin-bottom: 1rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(185, 28, 28, 0.12);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.pbl-steps,
+.objective-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.pbl-steps {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.objective-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.objective-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.objective-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 1.45rem 1.1rem auto;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgba(185, 28, 28, 0.07);
+}
+
+.objective-number {
+  display: inline-flex;
+  margin-bottom: 0.85rem;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
 }
 
 .blood-grid {
@@ -439,7 +531,9 @@ p {
 .interpretation-card:hover,
 .note-card:hover,
 .resource-card:hover,
-.info-card:hover {
+.info-card:hover,
+.objective-card:hover,
+.pbl-case:hover {
   transform: translateY(-6px);
   box-shadow: 0 24px 40px rgba(17, 24, 39, 0.12);
 }
@@ -793,12 +887,14 @@ p {
 
 @media (max-width: 1100px) {
   .hero-section,
+  .pbl-layout,
   .reaction-panel,
   .quiz-layout {
     grid-template-columns: 1fr;
   }
 
-  .blood-grid {
+  .blood-grid,
+  .objective-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -858,7 +954,9 @@ p {
   .two-column-grid,
   .resource-grid,
   .interpretation-grid,
-  .blood-grid {
+  .blood-grid,
+  .pbl-steps,
+  .objective-grid {
     grid-template-columns: 1fr;
   }
 
@@ -882,7 +980,16 @@ p {
   }
 
   .brand-text strong {
-    font-size: 0.9rem;
+    font-size: 0.86rem;
+  }
+
+  .brand-title {
+    flex-direction: column;
+    gap: 0.06rem;
+  }
+
+  .brand-identity {
+    font-size: 0.76rem;
   }
 
   .brand-text small {
